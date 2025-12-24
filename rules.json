@@ -1,0 +1,230 @@
+[
+    {
+        "triggers": [
+            "\\b(hello|hi|hey|good morning|good afternoon|good evening)\\b"
+        ],
+        "response": "Hello! I am your YTC college assistant. How can I help you today?"
+    },
+    {
+        "triggers": [
+            "\\b(how are you|how are you doing)\\b"
+        ],
+        "response": "I’m doing great and ready to help you with YTC info! How about you?"
+    },
+    {
+        "triggers": [
+            "\\b(about ytc|college overview|information about college|college info|ytc overview|what is ytc)\\b"
+        ],
+        "response": "Yashoda Technical Campus (YTC), established in 2011, is located in Wadhe, Satara, Maharashtra. It offers Engineering, Pharmacy, Management, and Architecture programs under Yashoda Shikshan Prasarak Mandal (YSPM). It is approved by AICTE, PCI, and affiliated with Shivaji University and DBATU, Lonere."
+    },
+    {
+        "triggers": [
+            "\\b(founder|who founded ytc|ytc founder|founder of yashoda technical campus)\\b"
+        ],
+        "response": "The founder of Yashoda Technical Campus (YTC) is Prof. Dasharath Sagare, who also serves as the Founder President of YSPM."
+    },
+    {
+        "triggers": [
+            "\\b(principal|principal name|who is the principal|head of the college)\\b"
+        ],
+        "response": "The Principal of Yashoda Technical Campus is Dr. Vikram Patil."
+    },
+    {
+        "triggers": [
+            "\\b(director|college director|head of institution)\\b"
+        ],
+        "response": "The Director of Yashoda Technical Campus is Prof. Dasharath Sagare."
+    },
+    {
+        "triggers": [
+            "\\b(chairman|who is chairman|college chairman)\\b"
+        ],
+        "response": "The Chairman of Yashoda Technical Campus is Prof. Dasharath Sagare."
+    },
+    {
+        "triggers": [
+            "\\b(vision|mission|college goal|ytc aim)\\b"
+        ],
+        "response": "YTC’s vision is to create globally competent professionals through quality education and innovation. Its mission is to foster research, creativity, and a strong ethical foundation among students."
+    },
+    {
+        "triggers": [
+            "\\b(courses|departments|engineering branches|courses offered|available programs)\\b"
+        ],
+        "response": "YTC offers programs in Engineering (Civil, CSE, Electrical, E&TC, Mechanical, AI-DS, Cyber Security, Robotics & AI), Pharmacy (D.Pharm, B.Pharm, M.Pharm), Management (MBA, BBA), Computer Applications (MCA, BCA), and Architecture (B.Arch)."
+    },
+    {
+        "triggers": [
+            "\\b(college timing|college time)\\b"
+        ],
+        "response": "The college timings are from 9:00 AM to 5:00 PM, Monday to Friday."
+    },
+    {
+        "triggers": [
+            "\\b(hostel timing|hostel time|when hostel closes|when hostel opens)\\b"
+        ],
+        "response": "The hostel timings are 6:00 AM to 9:30 PM for girls and 6:00 AM to 10:00 PM for boys, ensuring safety and discipline."
+    },
+    {
+        "triggers": [
+            "\\b(hostel|hostel facility|boys hostel|girls hostel)\\b"
+        ],
+        "response": "YTC provides separate hostels for boys and girls with Wi-Fi, mess, 24/7 security, and study areas."
+    },
+    {
+        "triggers": [
+            "\\b(hostel fees|accommodation charges|room charges|boarding fees)\\b"
+        ],
+        "response": "The hostel fees are approximately ₹40,000 per year including meals and maintenance."
+    },
+    {
+        "triggers": [
+            "\\b(canteen|food|cafeteria|canteen timing|canteen hours|food options)\\b"
+        ],
+        "response": "The college canteen offers hygienic and affordable food. It is open from 8:00 AM to 8:00 PM."
+    },
+    {
+        "triggers": [
+            "\\b(library|library timing|digital library|books|reading room)\\b"
+        ],
+        "response": "The library is open from 8:00 AM to 6:00 PM and offers thousands of books, e-resources, and digital databases."
+    },
+    {
+        "triggers": [
+            "\\b(transport|bus facility|college bus|transportation|bus service)\\b"
+        ],
+        "response": "YTC provides bus transportation from various parts of Satara and nearby areas for both students and staff."
+    },
+    {
+        "triggers": [
+            "\\b(placement|placement details|companies visited|highest package|placement stats)\\b"
+        ],
+        "response": "Top companies like TCS, Infosys, Tech Mahindra, and Wipro visit YTC. The average package is 3.5–5 LPA and the highest package is 12 LPA."
+    },
+    {
+        "triggers": [
+            "\\b(events|festivals|college fest|tech fest|cultural fest)\\b"
+        ],
+        "response": "YTC organizes annual events like technical fests, cultural festivals, workshops, and sports meets throughout the year."
+    },
+    {
+        "triggers": [
+            "\\b(sports|gym|fitness|sports facilities)\\b"
+        ],
+        "response": "The campus has sports grounds, indoor games, and a fully equipped gym for students."
+    },
+    {
+        "triggers": [
+            "\\b(medical|hospital|healthcare|first aid|medical room)\\b"
+        ],
+        "response": "The campus includes a medical room with first aid facilities and access to nearby hospitals for emergencies."
+    },
+    {
+        "triggers": [
+            "\\b(scholarships|financial aid|merit scholarships|government scholarships)\\b"
+        ],
+        "response": "YTC offers government and merit-based scholarships for eligible students each year."
+    },
+    {
+        "triggers": [
+            "\\b(contact|address|phone|email|website)\\b"
+        ],
+        "response": "Address: Yashoda Technical Campus, S.No. 242/1, Wadhe, NH-4, Satara, Maharashtra – 415011. Phone: +91-9172220775. Email: yspmadmin@yes.edu.in. Website: www.yes.edu.in"
+    },
+    {
+        "triggers": [
+            "\\b(uniform|dress code|college dress|id card)\\b"
+        ],
+        "response": "Students are required to wear the prescribed uniform and ID card during college hours."
+    },
+    {
+        "triggers": [
+            "\\b(attendance|attendance rules|minimum attendance)\\b"
+        ],
+        "response": "Students must maintain at least 75% attendance to be eligible for examinations."
+    },
+    {
+        "triggers": [
+            "\\b(labs|laboratories|computer labs|ai labs|engineering labs)\\b"
+        ],
+        "response": "YTC provides well-equipped labs across all departments for practical and research activities."
+    },
+    {
+        "triggers": [
+            "\\b(placements officer|placement incharge|who handles placement)\\b"
+        ],
+        "response": "The Training and Placement Cell is headed by experienced faculty members who coordinate student placements and internships."
+    },
+    {
+        "triggers": [
+            "\\b(discipline|rules|code of conduct|student regulations)\\b"
+        ],
+        "response": "YTC maintains strict discipline, focusing on punctuality, academic integrity, and respectful behavior on campus."
+    },
+    {
+        "triggers": [
+            "\\b(ragging|anti ragging|ragging policy)\\b"
+        ],
+        "response": "Ragging is strictly prohibited at YTC. The campus follows AICTE’s Anti-Ragging Policy with a dedicated committee and helpline."
+    },
+    {
+        "triggers": [
+            "\\b(labs timing|lab hours|computer lab timing)\\b"
+        ],
+        "response": "Laboratories are open from 9:00 AM to 5:00 PM on all working days."
+    },
+    {
+        "triggers": [
+            "\\b(bye|goodbye|exit|stop)\\b"
+        ],
+        "response": "Goodbye! Have a great day at YTC!"
+    },
+    {
+        "triggers": [
+            "tell me about hostel in"
+        ],
+        "response": "Yashoda Technical Campus provides separate hostels for boys and girls. These hostels are equipped with Wi-Fi, a mess for meals, 24/7 security, and dedicated study areas for students."
+    },
+    {
+        "triggers": [
+            "library timing in short"
+        ],
+        "response": "The library is open from 8:00 AM to 6:00 PM."
+    },
+    {
+        "triggers": [
+            "the principle of Yashoda Technical Campus"
+        ],
+        "response": "The Principal of Yashoda Technical Campus is Dr. Vikram Patil."
+    },
+    {
+        "triggers": [
+            "bye"
+        ],
+        "response": "Goodbye! Have a great day at YTC!"
+    },
+    {
+        "triggers": [
+            "tell me about the library timing"
+        ],
+        "response": "The library is open from 8:00 AM to 6:00 PM and offers thousands of books, e-resources, and digital databases."
+    },
+    {
+        "triggers": [
+            "good evening good evening"
+        ],
+        "response": "Hello! I am your YTC college assistant. How can I help you today?"
+    },
+    {
+        "triggers": [
+            "3"
+        ],
+        "response": "I'm sorry, I couldn't understand your question. As the Yashoda Technical Campus assistant, I can help you with information about courses, placements, campus facilities, and more.\n\nPlease ask me a specific question, for example: \"What courses are offered?\" or \"Tell me about the hostel facilities.\""
+    },
+    {
+        "triggers": [
+            "Attapur ka project"
+        ],
+        "response": "I'm sorry, I couldn't understand your question. As the Yashoda Technical Campus assistant, I can help you with information about courses, placements, campus facilities, and more.\n\nPlease ask me a specific question, for example: \"What courses are offered?\" or \"Tell me about the hostel facilities.\""
+    }
+]
